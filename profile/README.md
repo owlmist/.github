@@ -12,7 +12,7 @@
 
 ## About
 
-OwlMist reports on and explains developments in technology and science, in English and Vietnamese. The site is free to read, and articles link to their sources.
+OwlMist is a news and knowledge site about technology and science. Articles link to their sources so you can check them yourself.
 
 Read it in [English](https://www.owlmist.com/en) or [Vietnamese](https://www.owlmist.com/vi).
 
